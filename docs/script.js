@@ -68,7 +68,7 @@ function crc8_rohc(data) {
   return crc.toString(16).padStart(2, '0').toUpperCase();
 }
 
-const div = document.querySelector("div");
+const div = document.querySelector("#update-code");
 div.innerHTML = "<mark>"+getCode()+"</mark>";
 
 var d = new Date();
